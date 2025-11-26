@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leaf & Ledger — Landing</title>
+<style>
+    body{
+        margin:0;
+        font-family:Arial, Helvetica, sans-serif;
+        background:#0f1724;
+        color:#e6eef6;
+    }
+    header{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        padding:16px 30px;
+        background:#0b1220;
+    }
+    .logo{
+        display:flex;align-items:center;gap:10px;
+    }
+    .logo svg{height:40px;}
+    .nav a{
+        margin-left:16px;
+        color:#f6a11e;
+        text-decoration:none;
+        font-weight:bold;
+    }
+
+    .hero{
+        max-width:1100px;
+        margin:auto;
+        padding:60px 20px;
+        text-align:center;
+    }
+    .hero h1{
+        font-size:36px;
+        margin-bottom:10px;
+    }
+    .hero p{
+        color:#9aa4b2;
+        margin-bottom:20px;
+    }
+    .hero button{
+        background:#f6a11e;
+        padding:12px 20px;
+        border:none;
+        color:#000;
+        border-radius:8px;
+        font-weight:bold;
+        cursor:pointer;
+    }
+
+    .books{
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+        gap:20px;
+        max-width:1100px;
+        margin:30px auto;
+        padding:10px;
+    }
+    .book{
+        background:#0b1220;
+        padding:12px;
+        border-radius:10px;
+    }
+    .book img{
+        width:100%;
+        border-radius:8px;
+    }
+    .book h3{margin:8px 0;}
+    .book p{color:#9aa4b2;}
+
+    @media(max-width:600px){
+        .hero h1{font-size:28px;}
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <svg viewBox="0 0 64 64" fill="none">
+            <rect x="2" y="10" width="40" height="44" rx="4" fill="#07243a"/>
+            <path d="M44 14c4 0 10 6 10 12s-6 12-10 12" stroke="#f6a11e" stroke-width="3"/>
+            <path d="M12 20c6-6 16-6 22 0" stroke="#7fe082" stroke-width="2"/>
+        </svg>
+        <h2>Leaf & Ledger</h2>
+    </div>
+    <div class="nav">
+        <a href="register.html" target="_blank">Register</a>
+    </div>
+</header>
+
+<section class="hero">
+    <h1>Welcome to Leaf & Ledger</h1>
+    <p>Your next favorite book is just one click away.</p>
+    <button onclick="window.open('register.html','_blank')">Register Now</button>
+</section>
+
+<section class="books">
+    <div class="book">
+        <img src="https://picsum.photos/200/300?random=1">
+        <h3>The Midnight Library</h3>
+        <p>Matt Haig</p>
+    </div>
+
+    <div class="book">
+        <img src="https://picsum.photos/200/300?random=2">
+        <h3>Atomic Habits</h3>
+        <p>James Clear</p>
+    </div>
+
+    <div class="book">
+        <img src="https://picsum.photos/200/300?random=3">
+        <h3>Shoe Dog</h3>
+        <p>Phil Knight</p>
+    </div>
+</section>
+
+</body>
+</html>
