@@ -3,83 +3,109 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Leaf & Ledger — Landing</title>
+<title>Leaf & Ledger — Landing Page</title>
+
 <style>
-    body{
+    body {
         margin:0;
-        font-family:Arial, Helvetica, sans-serif;
         background:#0f1724;
         color:#e6eef6;
+        font-family:Arial, Helvetica, sans-serif;
     }
-    header{
+
+    /* Header */
+    header {
         display:flex;
         justify-content:space-between;
         align-items:center;
-        padding:16px 30px;
         background:#0b1220;
-    }
-    .logo{
-        display:flex;align-items:center;gap:10px;
-    }
-    .logo svg{height:40px;}
-    .nav a{
-        margin-left:16px;
-        color:#f6a11e;
-        text-decoration:none;
-        font-weight:bold;
+        padding:16px 25px;
     }
 
-    .hero{
-        max-width:1100px;
-        margin:auto;
-        padding:60px 20px;
-        text-align:center;
+    .logo {
+        display:flex;
+        align-items:center;
+        gap:10px;
     }
-    .hero h1{
-        font-size:36px;
+
+    .logo svg {
+        height:45px;
+    }
+
+    header h1 {
+        margin:0;
+        font-size:22px;
+    }
+
+    /* Hero Section */
+    .hero {
+        text-align:center;
+        padding:40px 20px;
+    }
+
+    .hero h2 {
+        font-size:32px;
         margin-bottom:10px;
     }
-    .hero p{
+
+    .hero p {
         color:#9aa4b2;
-        margin-bottom:20px;
-    }
-    .hero button{
-        background:#f6a11e;
-        padding:12px 20px;
-        border:none;
-        color:#000;
-        border-radius:8px;
-        font-weight:bold;
-        cursor:pointer;
+        margin-bottom:25px;
     }
 
-    .books{
-        display:grid;
-        grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+    .btns {
+        display:flex;
+        justify-content:center;
         gap:20px;
-        max-width:1100px;
-        margin:30px auto;
-        padding:10px;
+        margin-bottom:30px;
     }
-    .book{
+
+    .btns a {
+        padding:12px 20px;
+        background:#f6a11e;
+        color:#000;
+        text-decoration:none;
+        font-weight:bold;
+        border-radius:8px;
+    }
+
+    /* Books Section */
+    .books {
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));
+        gap:18px;
+        max-width:1000px;
+        margin:0 auto 40px;
+        padding:0 20px;
+    }
+
+    .book {
         background:#0b1220;
         padding:12px;
         border-radius:10px;
     }
-    .book img{
+
+    .book img {
         width:100%;
         border-radius:8px;
     }
-    .book h3{margin:8px 0;}
-    .book p{color:#9aa4b2;}
 
-    @media(max-width:600px){
-        .hero h1{font-size:28px;}
+    .book h3 {
+        font-size:18px;
+        margin:10px 0 4px;
+    }
+
+    .book p {
+        color:#9aa4b2;
+        margin:0;
+        font-size:14px;
     }
 </style>
 </head>
+
 <body>
 
+<!-- HEADER -->
 <header>
     <div class="logo">
         <svg viewBox="0 0 64 64" fill="none">
@@ -87,20 +113,27 @@
             <path d="M44 14c4 0 10 6 10 12s-6 12-10 12" stroke="#f6a11e" stroke-width="3"/>
             <path d="M12 20c6-6 16-6 22 0" stroke="#7fe082" stroke-width="2"/>
         </svg>
-        <h2>Leaf & Ledger</h2>
-    </div>
-    <div class="nav">
-        <a href="register.html" target="_blank">Register</a>
+        <h1>Leaf & Ledger</h1>
     </div>
 </header>
 
+
+<!-- HERO SECTION -->
 <section class="hero">
-    <h1>Welcome to Leaf & Ledger</h1>
-    <p>Your next favorite book is just one click away.</p>
-    <button onclick="window.open('register.html','_blank')">Register Now</button>
+    <h2>Welcome to Leaf & Ledger</h2>
+    <p>Discover your next great read. Thousands of books at your fingertips.</p>
+
+    <div class="btns">
+        <a href="register.html" target="_blank">Register</a>
+        <a href="login.html" target="_blank">Login</a>
+    </div>
 </section>
 
+
+<!-- BOOKS DISPLAY -->
+
 <section class="books">
+
     <div class="book">
         <img src="https://picsum.photos/200/300?random=1">
         <h3>The Midnight Library</h3>
@@ -118,6 +151,13 @@
         <h3>Shoe Dog</h3>
         <p>Phil Knight</p>
     </div>
+
+    <div class="book">
+        <img src="https://picsum.photos/200/300?random=4">
+        <h3>The Alchemist</h3>
+        <p>Paulo Coelho</p>
+    </div>
+
 </section>
 
 </body>
